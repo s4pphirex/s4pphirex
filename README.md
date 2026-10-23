@@ -12,4 +12,4 @@ $\color{#CF0003}\textsf{ - I'm not looking for friends "But you're in a socializ
 <br>
 <br>
 <br>
-<img width="799" height="571" alt="image" src="https://github.com/user-attachments/assets/8f5bd357-4a0f-430d-b7d9-1d3a380a6246" /><br>$\color{#F8B00D}\textsf{ I like Champion }$
+<img width="799" height="571" alt="image" src="https://github.com/user-attachments/assets/8f5bd357-4a0f-430d-b7d9-1d3a380a6246" /><br>$\color{#F8B00D}\textsf{ Champion }$
